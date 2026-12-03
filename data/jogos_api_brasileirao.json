@@ -3,11 +3,11 @@
     "fonte": "football-data.org (v4 / BSA)",
     "clube": "São Paulo FC",
     "competicao": "Brasileirão Série A",
-    "atualizado_em": "2026-11-26T23:08:17-03:00",
+    "atualizado_em": "2026-12-03T03:20:47-03:00",
     "temporadas": [
       2026
     ],
-    "total_partidas": 37
+    "total_partidas": 38
   },
   "partidas": [
     {
@@ -1141,6 +1141,37 @@
       "saldo_gols": 2,
       "resultado": "V",
       "pontos": 3,
+      "tecnico_spfc": null,
+      "formacao_spfc": null,
+      "cartoes_amarelos": null,
+      "cartoes_vermelhos": null,
+      "cartoes_amarelos_adversario": null,
+      "cartoes_vermelhos_adversario": null,
+      "gols": null,
+      "chutes": null,
+      "chutes_no_alvo": null,
+      "posse_de_bola": null,
+      "passes": null,
+      "precisao_passes": null,
+      "faltas": null,
+      "escanteios": null,
+      "impedimentos": null
+    },
+    {
+      "id": 555110,
+      "temporada": 2026,
+      "rodada": 38,
+      "data": "2026-12-02",
+      "hora": "21:30",
+      "mando": "Fora",
+      "adversario": "Athletico-PR",
+      "adversario_estado": "PR",
+      "arena": "Ligga Arena, Curitiba",
+      "gols_pro": 1,
+      "gols_contra": 1,
+      "saldo_gols": 0,
+      "resultado": "E",
+      "pontos": 1,
       "tecnico_spfc": null,
       "formacao_spfc": null,
       "cartoes_amarelos": null,

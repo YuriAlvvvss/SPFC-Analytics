@@ -1,15 +1,5 @@
 {
-  "atualizado_em": "2026-11-26T23:08:17-03:00",
-  "tem_proximo_jogo": true,
-  "proximo_jogo": {
-    "data": "2026-12-02",
-    "hora": "21:30",
-    "horario_definido": true,
-    "adversario": "Athletico-PR",
-    "mando": "Fora",
-    "rodada": 38,
-    "temporada": 2026,
-    "competicao": "Brasileirão Série A",
-    "status": "TIMED"
-  }
+  "atualizado_em": "2026-12-03T03:20:47-03:00",
+  "tem_proximo_jogo": false,
+  "proximo_jogo": null
 }

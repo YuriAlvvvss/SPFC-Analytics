@@ -4,7 +4,7 @@
     "competicao": "Campeonato Brasileiro Série A — Era dos Pontos Corridos",
     "temporada_inicio": 2003,
     "temporada_fim": 2026,
-    "total_partidas": 931,
+    "total_partidas": 932,
     "temporadas_com_cartoes": [
       2014,
       2015,
@@ -51,7 +51,7 @@
     ],
     "fonte_cartoes": "campeonato-brasileiro-cartoes.csv (2014–2024), campeonato-brasileiro-estatisticas-full.csv (2025) e API pública ESPN (2026)",
     "fonte_gols": "campeonato-brasileiro-gols.csv (2014–2025) e API pública ESPN (2026)",
-    "gerado_em": "2026-11-27T02:08:19Z"
+    "gerado_em": "2026-12-03T06:20:49Z"
   },
   "partidas": [
     {
@@ -32952,6 +32952,44 @@
       "faltas": 18,
       "escanteios": 4,
       "impedimentos": 5
+    },
+    {
+      "id": 401841338,
+      "temporada": 2026,
+      "rodada": 38,
+      "data": "2026-12-02",
+      "hora": "21:30",
+      "mando": "Fora",
+      "adversario": "Athletico-PR",
+      "adversario_estado": "PR",
+      "arena": "Ligga Arena, Curitiba",
+      "gols_pro": 1,
+      "gols_contra": 1,
+      "saldo_gols": 0,
+      "resultado": "E",
+      "pontos": 1,
+      "tecnico_spfc": null,
+      "formacao_spfc": "3-4-2-1",
+      "cartoes_amarelos": 4,
+      "cartoes_vermelhos": 0,
+      "cartoes_amarelos_adversario": 2,
+      "cartoes_vermelhos_adversario": 0,
+      "gols": [
+        {
+          "jogador": "Gastón Benavídez",
+          "minuto": "36",
+          "tipo": "Gol contra",
+          "gol_contra": true
+        }
+      ],
+      "chutes": 8,
+      "chutes_no_alvo": 2,
+      "posse_de_bola": 54,
+      "passes": 533,
+      "precisao_passes": 88,
+      "faltas": 17,
+      "escanteios": 3,
+      "impedimentos": 3
     }
   ]
 }
